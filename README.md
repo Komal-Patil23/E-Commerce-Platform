@@ -1,5 +1,5 @@
 
-# Professional MERN E-Commerce
+# E-Commerce Platform
 
 ## Backend
 cd backend
